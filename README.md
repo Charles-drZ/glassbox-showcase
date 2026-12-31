@@ -2,13 +2,13 @@
 
 # GlassBox — iOS & watchOS
 
-**An independent wellbeing and productivity product for iPhone, with Settle as a dedicated Apple Watch meditation experience.**
+**An independent wellbeing and productivity app for iPhone and Apple Watch.**
 
 **Swift · SwiftUI · SwiftData · CloudKit · HealthKit · StoreKit 2 · watchOS**
 
 GlassBox combines habits, tasks, mood, journaling and gentle progression around one product idea: *productivity without guilt*. I work on its SwiftUI implementation, Apple-platform integrations, persistence, debugging, validation and release preparation.
 
-**Status:** Active iPhone TestFlight/product hardening and watchOS refinement. **Not App Store shipped.** Implementation is private; this repository documents the product, engineering decisions and selected real application screenshots.
+**Status:** In TestFlight, being prepared for the App Store. Implementation is private; this repository documents the product, engineering decisions and selected real application screenshots.
 
 ## See the product
 
@@ -29,6 +29,8 @@ The images below are real, privacy-reviewed iPhone captures from an earlier acce
 Hungarian is the original product language; English localization is also supported.
 
 ### Settle on Apple Watch
+
+Settle is also being prepared as a standalone Apple Watch app, **GlassBox Settle**.
 
 Three real, owner-supplied watchOS captures from **November 8, 2026** show the Settle meditation interface. These are application views, not rendered concepts; still images do not by themselves validate the underlying Watch runtime or HealthKit side effects.
 
@@ -72,11 +74,11 @@ This executable example supports discussion of engineering choices; passing its 
 
 ## How I develop
 
-GlassBox is also the practical Apple application behind my [skill-guided Codex workflow](https://github.com/Charles-drZ/glassbox-development-workflow). It combines official and project-specific SwiftUI/Xcode/test-evidence skills with accepted scope, source review, native tooling and human acceptance; the skills do not authorize builds or device access by themselves.
+I build GlassBox with two AI agents, **Claude and Codex**: accepted scope, independent review, Xcode Cloud builds and tests, device checks and my own acceptance. See [how I build with Claude and Codex](https://github.com/Charles-drZ/glassbox-development-workflow).
 
 ## Current limits and public boundary
 
-GlassBox remains under TestFlight/release hardening. Newer features and UX proposals are not automatically accepted because a PR merged or a host test passed.
+GlassBox is in TestFlight and being prepared for release. Newer features and UX proposals are not automatically accepted because a PR merged or a host test passed.
 
 The repository does not publish private application source, signing/CloudKit/StoreKit configuration, internal fixtures, prompts, operational identifiers or user data. No App Store release is claimed.
 
@@ -85,7 +87,7 @@ The repository does not publish private application source, signing/CloudKit/Sto
 ## Related Apple work
 
 - [GlassPort — native macOS developer workspace](https://github.com/Charles-drZ/glassport-showcase)
-- [Skill-guided Apple development workflow](https://github.com/Charles-drZ/glassbox-development-workflow)
+- [How I build with Claude and Codex](https://github.com/Charles-drZ/glassbox-development-workflow)
 - [Developer profile](https://github.com/Charles-drZ)
 
 For future accepted milestones, follow [@Charles-drZ](https://github.com/Charles-drZ).
